@@ -1,0 +1,9 @@
+2026-06-04 09:26:20 | INFO     | ============================================================
+2026-06-04 09:26:20 | INFO     |   NSE Intraday Trader  |  Paytm Money  |  RSI + PA
+2026-06-04 09:26:20 | INFO     | ============================================================
+2026-06-04 09:26:20 | INFO     |   Watchlist : ['ADANIENT', 'ADANIPORTS', 'APOLLOHOSP', 'ASIANPAINT', 'AXISBANK', 'BAJAJ-AUTO', 'BAJFINANCE', 'BAJAJFINSV', 'BPCL', 'BHARTIARTL', 'BRITANNIA', 'CIPLA', 'COALINDIA', 'DIVISLAB', 'DRREDDY', 'EICHERMOT', 'GRASIM', 'HCLTECH', 'HDFCBANK', 'HDFCLIFE', 'HEROMOTOCO', 'HINDALCO', 'HINDUNILVR', 'ICICIBANK', 'ITC', 'INDUSINDBK', 'INFY', 'JSWSTEEL', 'KOTAKBANK', 'LT', 'LTIM', 'MM', 'MARUTI', 'NESTLEIND', 'NTPC', 'ONGC', 'POWERGRID', 'RELIANCE', 'SBILIFE', 'SBIN', 'SUNPHARMA', 'TCS', 'TATACONSUM', 'TATAMOTORS', 'TATASTEEL', 'TECHM', 'TITAN', 'ULTRACEMCO', 'WIPRO', 'ZOMATO']
+2026-06-04 09:26:20 | INFO     |   SL        : 0.5%   Target: 1.0%
+2026-06-04 09:26:20 | INFO     |   Max trades: 2   Capital/trade: ₹5000
+2026-06-04 09:26:20 | INFO     |   Square-off: 15:10 IST   No new after: 14:45 IST
+2026-06-04 09:26:20 | INFO     |   Poll every: 60s
+2026-06-04 09:26:20 | INFO     | ============================================================
